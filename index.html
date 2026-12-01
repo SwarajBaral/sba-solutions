@@ -107,6 +107,9 @@ a { color: inherit; }
 .sec-head { display: grid; gap: .9rem; max-width: 38rem; margin-bottom: 2.5rem; }
 .sec-head h2 { font-size: clamp(1.9rem, 4.2vw, 3rem); font-weight: 700; }
 .sec-head p { color: var(--muted); }
+.team { display: grid; gap: .3rem; }
+.team p { margin: 0; }
+.team h4 { margin: 0; font-family: var(--font-display); font-weight: 650; font-size: 1.05rem; letter-spacing: -0.01em; }
 
 .grid {
   display: grid;
@@ -134,12 +137,18 @@ a { color: inherit; }
 .contact h2 { font-size: clamp(2rem, 4.8vw, 3.4rem); font-weight: 700; }
 .contact p { color: var(--muted); }
 .addr { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; }
+.btn.ig { gap: .5rem; }
+.btn.ig svg { width: 1.1rem; height: 1.1rem; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 
 footer { border-top: 1px solid var(--line); }
 footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; padding-block: 1.5rem 2rem; color: var(--muted); font-size: .9rem; }
 
+.nav .nav-ig { display: inline-flex; align-items: center; gap: .4rem; }
+.nav-ig svg { width: 1.15rem; height: 1.15rem; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
 @media (max-width: 36rem) {
-  .nav a:not(.btn) { display: none; }
+  .nav a:not(.btn):not(.nav-ig) { display: none; }
+  .nav-ig span { display: none; }
+  .nav { gap: 1rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -157,6 +166,10 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   <nav class="nav" aria-label="Main">
     <a href="#services">Services</a>
     <a href="#about">About</a>
+    <a class="nav-ig" href="https://www.instagram.com/sba.solutions26/" target="_blank" rel="noopener" aria-label="Instagram @sba.solutions26">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>
+      <span>@sba.solutions26</span>
+    </a>
     <a class="btn" href="mailto:support@sbasolutions.in">Contact us</a>
   </nav>
 </header>
@@ -214,7 +227,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         </article>
         <article class="svc">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v16H3zM3 9h18M9 9v11"/></svg>
-          <h3>Website design</h3>
+          <h3>Website & Logo design</h3>
           <p>Clear, responsive layouts that look right on a phone first and make it easy for visitors to get in touch.</p>
         </article>
         <article class="svc">
@@ -250,6 +263,12 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     <div class="wrap section about">
       <div class="sec-head" style="margin-bottom:0">
         <h2>A small team you can reach directly</h2>
+        <div class="team">
+          <p>We are</p>
+          <h4>Swaraj Baral: The Mind</h4>
+          <h4>Biswajit Chaudhury: The Heart</h4>
+          <h4>Ashutosh Pattnayak: The Soul</h4>
+        </div>
         <p>SBA Solutions is a small engineering studio. You talk to the people writing your software, and you keep full ownership of what we build.</p>
       </div>
       <div class="points">
@@ -276,6 +295,10 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <p>Send a short note about your business and what you want to fix. We reply with questions or a proposal.</p>
         <div class="addr">
           <a class="btn" href="mailto:support@sbasolutions.in">Contact us</a>
+          <a class="btn ghost ig" href="https://www.instagram.com/sba.solutions26/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>
+            @sba.solutions26
+          </a>
         </div>
       </div>
     </div>
@@ -285,6 +308,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 <footer>
   <div class="wrap">
     <span>&copy; 2026 SBA Solutions</span>
+    <a href="https://www.instagram.com/sba.solutions26/" target="_blank" rel="noopener">Instagram: @sba.solutions26</a>
   </div>
 </footer>
 
